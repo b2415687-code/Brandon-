@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>El Nopal - Planta Medicinal</title>
+ 
+<style>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+ 
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    color: #333;
+    line-height: 1.7;
+}
+ 
+/* ENCABEZADO */
+header {
+    background-color: #176b35;
+    color: white;
+    padding: 25px 15px;
+    text-align: center;
+}
+ 
+.encabezado {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+}
+ 
+.encabezado img {
+    width: 110px;
+    height: 110px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid white;
+}
+ 
+header h1 {
+    font-size: 42px;
+    letter-spacing: 3px;
+}
+ 
+header p {
+    margin-top: 10px;
+    font-size: 17px;
+}
+ 
+/* CUERPO */
+main {
+    max-width: 1000px;
+    margin: 25px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #0002;
+}
+ 
+section {
+    margin-bottom: 35px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #ddd;
+}
+ 
+h2 {
+    color: #176b35;
+    margin-bottom: 15px;
+    font-size: 25px;
+}
+ 
+section img {
+    width: 100%;
+    max-height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin: 15px 0;
+}
+ 
+strong {
+    color: #176b35;
+}
+ 
+ul {
+    margin-left: 25px;
+    margin-top: 10px;
+}
+ 
+.nota {
+    background: #e8f5e9;
+    padding: 15px;
+    border-left: 5px solid #176b35;
+    border-radius: 6px;
+}
+ 
+footer {
+    background: #176b35;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 25px;
+}
+ 
+/* ADAPTACIÓN A CELULARES */
+@media(max-width: 600px) {
+    .encabezado {
+        gap: 10px;
+    }
+ 
+    .encabezado img {
+        width: 70px;
+        height: 70px;
+    }
+ 
+    header h1 {
+        font-size: 25px;
+    }
+ 
+    main {
+        margin: 12px;
+        padding: 18px;
+    }
+ 
+    h2 {
+        font-size: 21px;
+    }
+}
+</style>
+</head>
+ 
+<body>
+ 
+<!-- ENCABEZADO -->
+<header>
+    <div class="encabezado">
+ 
+        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Opuntia_ficus-indica.jpg"
+        alt="Nopal a la izquierda">
+ 
+        <h1>EL NOPAL</h1>
+ 
+        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Opuntia_ficus-indica.jpg"
+        alt="Nopal a la derecha">
+ 
+    </div>
+ 
+    <p>Una planta mexicana con gran valor nutricional y tradicional</p>
+</header>
+ 
+<!-- CONTENIDO PRINCIPAL -->
+<main>
+ 
+<section>
+    <h2>1. ¿Qué es el nopal?</h2>
+ 
+    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Opuntia_ficus-indica.jpg"
+    alt="Planta de nopal">
+ 
+    <p>
+    El <strong>nopal</strong>, cuyo nombre científico es
+    <strong>Opuntia ficus-indica</strong>, es una planta
+    perteneciente a la familia de los cactus.
+    </p>
+ 
+    <p>
+    Es originario de América y tiene una gran importancia
+    en México por su uso alimenticio, cultural y tradicional.
+    Sus pencas son verdes, carnosas y contienen pequeñas espinas.
+    </p>
+</section>
+ 
+<section>
+    <h2>2. Características del nopal</h2>
+ 
+    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Opuntia_ficus-indica.jpg"
+    alt="Características del nopal">
+ 
+    <ul>
+        <li><strong>Color:</strong> verde.</li>
+        <li><strong>Familia:</strong> Cactaceae.</li>
+        <li><strong>Forma:</strong> pencas planas y ovaladas.</li>
+        <li><strong>Fruto:</strong> tuna.</li>
+        <li><strong>Adaptación:</strong> puede crecer en zonas secas.</li>
+        <li><strong>Clima:</strong> principalmente cálido y semiárido.</li>
+    </ul>
+</section>
+ 
+<section>
+    <h2>3. Propiedades nutricionales</h2>
+ 
+    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Nopal.jpg"
+    alt="Nopales frescos">
+ 
+    <p>El nopal contiene diferentes nutrientes importantes:</p>
+ 
+    <ul>
+        <li><strong>Fibra:</strong> favorece el funcionamiento digestivo.</li>
+        <li><strong>Agua:</strong> contribuye a la hidratación.</li>
+        <li><strong>Vitamina C:</strong> participa en el funcionamiento del sistema inmunológico.</li>
+        <li><strong>Minerales:</strong> contiene calcio, potasio y magnesio.</li>
+        <li><strong>Antioxidantes:</strong> contiene compuestos vegetales que ayudan a proteger las células.</li>
+    </ul>
+</section>
+ 
+<section>
+    <h2>4. Usos medicinales tradicionales</h2>
+ 
+    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Opuntia_ficus-indica.jpg"
+    alt="Nopal como planta medicinal tradicional">
+ 
+    <p>
+    El nopal se ha utilizado tradicionalmente en la medicina
+    popular mexicana. Entre sus usos tradicionales se encuentran:
+    </p>
+ 
+    <ul>
+        <li><strong>Digestión:</strong> se consume por su contenido de fibra.</li>
+        <li><strong>Control de glucosa:</strong> se ha investigado su posible efecto sobre los niveles de azúcar en sangre.</li>
+        <li><strong>Salud cardiovascular:</strong> se estudian sus posibles efectos sobre el colesterol.</li>
+        <li><strong>Alimentación saludable:</strong> puede formar parte de una dieta equilibrada.</li>
+    </ul>
+ 
+    <p class="nota">
+    <strong>Importante:</strong> algunos de estos efectos todavía
+    necesitan más investigación. El nopal no cura enfermedades
+    ni sustituye los tratamientos médicos.
+    </p>
+</section>
+ 
+<section>
+    <h2>5. Formas de consumo</h2>
+ 
+    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Nopal.jpg"
+    alt="Preparación de nopales">
+ 
+    <p>El nopal se puede consumir de diferentes maneras:</p>
+ 
+    <ul>
+        <li>En ensaladas.</li>
+        <li>Asado.</li>
+        <li>Hervido.</li>
+        <li>En jugos y licuados.</li>
+        <li>En sopas y guisados.</li>
+    </ul>
+</section>
+ 
+<section>
+    <h2>6. Precauciones</h2>
+ 
+    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Opuntia_ficus-indica.jpg"
+    alt="Pencas de nopal">
+ 
+    <ul>
+        <li>Debe limpiarse y retirarse correctamente las espinas antes de consumirlo.</li>
+        <li>Su consumo puede causar molestias digestivas en algunas personas.</li>
+        <li>Las personas que toman medicamentos para controlar la glucosa deben consultar a un profesional de salud antes de utilizar preparados concentrados de nopal.</li>
+        <li>No debe utilizarse como sustituto de medicamentos.</li>
+    </ul>
+</section>
+ 
+<section>
+    <h2>7. Importancia del nopal en México</h2>
+ 
+    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Opuntia_ficus-indica.jpg"
+    alt="Nopal mexicano">
+ 
+    <p>
+    El <strong>nopal es un símbolo de la cultura mexicana</strong>.
+    Se encuentra representado en el escudo nacional y forma parte
+    de la gastronomía y las tradiciones de nuestro país.
+    </p>
+ 
+    <p>
+    Además, es una planta importante para las regiones áridas,
+    debido a su capacidad de adaptarse a condiciones de poca agua.
+    </p>
+</section>
+ 
+</main>
+ 
+<!-- PIE DE PÁGINA -->
+<footer>
+    <p>Proyecto de investigación: El Nopal</p>
+    <p>Planta medicinal y alimenticia de México</p>
+</footer>
+ 
+</body>
+</html>
